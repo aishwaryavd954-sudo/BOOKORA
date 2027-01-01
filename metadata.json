@@ -1,0 +1,6 @@
+{
+  "name": "BOOKORA",
+  "description": "A contemporary online bookstore offering a thoughtfully curated collection of fiction, non-fiction, classics, and modern reads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

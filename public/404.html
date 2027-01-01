@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BOOKORA | Redirecting...</title>
+    <script>
+      // Fallback redirect for GitHub Pages direct links into the SPA
+      (function () {
+        var path = window.location.pathname;
+        var base = path.split('/').slice(0, -1).join('/') + '/';
+        if (!window.location.hash) {
+          window.location.replace(window.location.origin + base + '#/');
+        }
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
