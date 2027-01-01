@@ -68,10 +68,14 @@ export function ProductDetails() {
         <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
           {/* Left gallery column */}
           <div className="lg:col-span-5 lg:sticky lg:top-28">
-            <div className="flex items-center justify-center border border-[#E8E2D8] bg-[#F8F5EF] p-10 sm:p-14">
-              <div className="w-full max-w-[300px]">
+            <div className="group flex flex-col items-center justify-center border border-[#E8E2D8] pedestal-well p-10 sm:p-14">
+              <div className="w-full max-w-[300px] transition-transform duration-500 ease-out hover:[transform:perspective(1000px)_rotateY(-6deg)_translateY(-4px)]">
                 <BookCover book={book} size="lg" />
               </div>
+              <div
+                aria-hidden="true"
+                className="mt-5 h-3 w-[220px] rounded-[100%] bg-[#173C35]/18 blur-[8px]"
+              />
             </div>
           </div>
 

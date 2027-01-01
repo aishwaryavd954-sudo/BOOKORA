@@ -25,14 +25,15 @@ export function Newsletter() {
   };
 
   return (
-    <section className="border-t border-[#E8E2D8] bg-[#F8F5EF] py-20">
+    <section className="hero-editorial-bg border-t border-[#E8E2D8] py-20 lg:py-24">
       <div className="mx-auto max-w-[1200px] px-6 lg:px-8">
         <div className="mx-auto max-w-xl text-center">
-          <p className="text-xs font-medium tracking-[0.14em] text-[#77736C] uppercase">
+          <div aria-hidden="true" className="mx-auto mb-5 h-px w-16 subtle-rule-gold" />
+          <p className="text-xs font-medium tracking-[0.16em] text-[#77736C] uppercase">
             The Reading Letter
           </p>
-          <h2 className="mt-3 font-display text-3xl font-semibold leading-tight text-[#242424] sm:text-4xl">
-            A Little More Magic in Your Inbox
+          <h2 className="mt-3 font-display text-3xl font-semibold leading-tight text-[#173C35] sm:text-4xl">
+            A Little More <span className="italic font-medium text-[#A68650]">Magic</span> in Your Inbox
           </h2>
           <p className="mt-4 text-[15px] leading-relaxed text-[#77736C]">
             Receive seasonal reading lists, new arrival dispatches, and thoughtful essays from our editors once every two weeks.
